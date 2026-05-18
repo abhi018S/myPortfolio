@@ -1,0 +1,255 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(to right, #0b0f1a, #111827);
+  color: white;
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  padding: 18px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(11, 15, 26, 0.8);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.logo {
+  font-size: 26px;
+  color: #00c3ff;
+  font-weight: bold;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00c3ff;
+}
+
+/* HOME */
+.home {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 120px 60px;
+}
+
+.home-content {
+  max-width: 650px;
+}
+
+.home-content h1 {
+  font-size: 60px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+
+.home-content span {
+  color: #00c3ff;
+}
+
+.home-content h3 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #cbd5e1;
+}
+
+.home-content p {
+  font-size: 17px;
+  margin-bottom: 22px;
+  color: #d1d5db;
+  line-height: 1.7;
+}
+
+.social-icons a {
+  font-size: 24px;
+  color: #00c3ff;
+  margin-right: 18px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: white;
+  transform: scale(1.2);
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  padding: 14px 32px;
+  background: #00c3ff;
+  color: black;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+  box-shadow: 0px 0px 20px rgba(0,195,255,0.4);
+}
+
+.btn:hover {
+  background: white;
+  color: black;
+  box-shadow: 0px 0px 25px rgba(255,255,255,0.4);
+}
+
+/* PROFILE IMAGE */
+.home-img img {
+  width: 320px;
+  border-radius: 50%;
+  border: 5px solid #00c3ff;
+  box-shadow: 0px 0px 40px rgba(0,195,255,0.6);
+  transition: 0.3s;
+}
+
+.home-img img:hover {
+  transform: scale(1.05);
+}
+
+/* SECTIONS */
+section {
+  padding: 80px 60px;
+}
+
+.heading {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 45px;
+}
+
+.heading span {
+  color: #00c3ff;
+}
+
+/* ABOUT */
+.about-content {
+  max-width: 950px;
+  margin: auto;
+  text-align: center;
+  color: #cbd5e1;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* SKILLS */
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* PROJECTS */
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* EDUCATION */
+.education-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* CERTIFICATES */
+.cert-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 15px;
+}
+
+/* BOX DESIGN */
+.skill-box, .project-box, .edu-box, .cert-box {
+  background: rgba(17, 24, 39, 0.9);
+  padding: 25px;
+  border-radius: 15px;
+  transition: 0.3s;
+  border: 1px solid transparent;
+  text-align: center;
+}
+
+.skill-box:hover, .project-box:hover, .edu-box:hover, .cert-box:hover {
+  border: 1px solid #00c3ff;
+  transform: translateY(-8px);
+  box-shadow: 0px 0px 20px rgba(0,195,255,0.3);
+}
+
+.skill-box h3, .project-box h3, .edu-box h3 {
+  color: #00c3ff;
+  margin-bottom: 10px;
+}
+
+.skill-box p, .project-box p, .edu-box p {
+  color: #cbd5e1;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* CONTACT */
+.contact-container {
+  text-align: center;
+  font-size: 18px;
+  color: #cbd5e1;
+}
+
+.contact-container p {
+  margin: 14px 0;
+}
+
+.contact-container i {
+  color: #00c3ff;
+  margin-right: 10px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111827;
+  color: #cbd5e1;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .home {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .home-content h1 {
+    font-size: 45px;
+  }
+
+  .home-img img {
+    width: 240px;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 12px;
+    padding: 15px;
+  }
+}
